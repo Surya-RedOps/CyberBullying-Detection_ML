@@ -1,0 +1,5 @@
+# Essential dependencies for cyberbullying detection
+# ML Model Implementation - uses only Python standard library
+# - TF-IDF Vectorization (custom implementation)
+# - Logistic Regression (custom implementation)
+# - No external ML libraries required
